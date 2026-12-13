@@ -1,0 +1,1 @@
+Solo aloja la clave pública de Tesla Fleet en /.well-known/appspecific/com.tesla.3p.public-key.pem.
